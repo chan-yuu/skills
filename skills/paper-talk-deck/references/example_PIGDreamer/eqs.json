@@ -1,0 +1,23 @@
+{
+ "pomdp": "$\\mathrm{POMDP}:(S,A,P,R,Z,O,\\gamma),\\quad \\mathrm{CPOMDP}:(S,A,P,R,Z,O,C,d,\\gamma),\\quad h_t=\\{z_0,a_0,\\ldots,a_{t-1},z_t\\}$",
+ "belief": "$b_t(s)=\\Pr(s_t=s\\,|\\,h_t,b_0),\\qquad R_B(b,a)=\\sum_{s\\in S}b(s)R(s,a),\\qquad b^{a,z}=\\tau(b,a,z)$",
+ "eq2a": "$\\max_\\pi\\ V_R(b_0)=\\mathbb{E}_{a_t\\sim\\pi}\\left[\\sum_{t=0}^{\\infty}\\gamma^{t}R_B(b_t,a_t)\\,\\vert\\,b_0\\right]$",
+ "eq2b": "$\\mathrm{s.t.}\\ \\ V_{C_i}(b_0)=\\mathbb{E}_{a_t\\sim\\pi}\\left[\\sum_{t=0}^{\\infty}\\gamma^{t}C_{iB}(b_t,a_t)\\,\\vert\\,b_0\\right]\\leq b_i,\\quad\\forall i\\in[m]\\qquad(2)$",
+ "eq3": "$V^{*}_R(b)=\\max_{a\\in A}\\left[R_B(b,a)+\\gamma\\sum_{z\\in Z}\\Pr(z\\,|\\,b,a)\\,V^{*}_R(b^{a,z})\\right]\\qquad(3)$",
+ "eq5": "$V^{*}_R(s)=\\max_{a\\in A}\\left[R(s,a)+\\gamma\\sum_{s^{\\prime}}P(s^{\\prime}|s,a)\\,V^{*}_R(s^{\\prime})\\right]\\qquad(5)$",
+ "eq6": "$V^{*}_R(b)=\\sum_{s\\in S}b(s)\\,V^{*}_R(s)\\qquad(6)$",
+ "eq7": "$V^{*}_t(b)=\\max_{\\alpha\\in\\Gamma_t}\\sum_{s\\in S}\\alpha(s)\\,b(s)\\qquad(7)$",
+ "cplx": "$|\\Gamma_t|=O\\left(|A|\\,|\\Gamma_{t-1}|^{|Z|}\\right)\\qquad \\mathrm{vs.}\\qquad |S|$",
+ "thm": "$V^{*}_{asym}(b)\\ \\geq\\ V^{*}_{sym}(b),\\qquad \\forall\\, b\\in B$",
+ "pf1": "$V^{*}_{asym}(b)=\\sum_{s}b(s)\\max_{a}\\left[R(s,a)+\\gamma\\sum_{s^{\\prime}}P(s^{\\prime}|s,a)V^{*}(s^{\\prime})\\right]\\ \\geq\\ \\max_{a}\\sum_{s}b(s)\\left[R(s,a)+\\gamma\\sum_{s^{\\prime}}P(s^{\\prime}|s,a)V^{*}(s^{\\prime})\\right]$",
+ "pf2": "$\\sum_{z}\\sum_{s,s^{\\prime}}\\Pr(z|a,s^{\\prime})P(s^{\\prime}|s,a)b(s)\\max_{\\alpha}\\alpha(s^{\\prime})\\ \\geq\\ \\sum_{z}\\max_{\\alpha}\\sum_{s,s^{\\prime}}\\Pr(z|a,s^{\\prime})P(s^{\\prime}|s,a)b(s)\\alpha(s^{\\prime})$",
+ "eq9": "$\\mathcal{L}_{dyn}=\\mathcal{L}_{rep}(\\hat{s}^{-}_t,s^{-}_t)+\\mathcal{L}_{rep}(\\hat{s}^{+}_t,s^{+}_t),\\qquad \\mathcal{L}_{rep}(q,p)=\\alpha\\,\\mathrm{KL}[q\\,\\Vert\\,\\mathrm{sg}(p)]+\\beta\\,\\mathrm{KL}[\\mathrm{sg}(q)\\,\\Vert\\,p]\\qquad(9,10)$",
+ "eq11": "$\\mathcal{L}_{align}=\\mathcal{L}_{rep}(s^{*}_t,\\ s^{-}_t)\\qquad(11)$",
+ "eq12": "$\\mathcal{L}_{pred}=-\\ln p^{+}_\\phi(\\hat{r}_t\\,|\\,s^{*}_t,s^{+}_t)-\\ln p^{+}_\\phi(\\hat{c}_t\\,|\\,s^{*}_t,s^{+}_t)\\qquad(12)$",
+ "eq13": "$\\mathcal{L}_{dec}=-\\ln p^{-}_\\phi(\\hat{o}_t,\\hat{i}_t\\,|\\,s^{*}_t)-\\ln p^{+}_\\phi(\\hat{i}_t\\,|\\,s^{+}_t)\\qquad(13)$",
+ "eq14": "$\\mathcal{L}_\\phi=\\mathcal{L}_{dyn}+\\mathcal{L}_{align}+\\mathcal{L}_{dec}+\\mathcal{L}_{pred}\\qquad(14)$",
+ "eq15": "$a_t\\sim\\pi_\\theta(a_t\\,|\\,s^{-}_t),\\qquad v_{\\psi_r}(s^{-}_t,s^{+}_t)\\approx\\mathbb{E}_{\\pi_\\theta}[R^{\\lambda}_t],\\qquad v_{\\psi_c}(s^{-}_t,s^{+}_t)\\approx\\mathbb{E}_{\\pi_\\theta}[C^{\\lambda}_t]\\qquad(15)$",
+ "eq16": "$R^{\\lambda}(s^{-}_t,s^{+}_t)=\\hat{r}_t+\\gamma\\left((1-\\lambda)V_{\\psi_r}(s^{-}_{t+1},s^{+}_{t+1})+\\lambda R^{\\lambda}(s^{-}_{t+1},s^{+}_{t+1})\\right),\\qquad R^{\\lambda}(s^{-}_T,s^{+}_T)=V_{\\psi_r}(s^{-}_T,s^{+}_T)$",
+ "eq18": "$\\mathcal{L}(\\theta)=-\\sum_{t=1}^{T}\\left(\\mathrm{sg}(R^{\\lambda}(s_t))+\\eta\\,\\mathrm{H}[\\pi_\\theta(a_t|s^{-}_t)]-\\Psi(C^{\\lambda}(s_t),\\lambda^{p}_k,\\mu_k)\\right)\\qquad(18)$",
+ "metric": "$\\hat{J}(\\pi)=\\frac{1}{E}\\sum_{i=1}^{E}\\sum_{t=0}^{T_{ep}}r_t,\\qquad \\hat{J}_c(\\pi)=\\frac{1}{E}\\sum_{i=1}^{E}\\sum_{t=0}^{T_{ep}}c_t$"
+}
