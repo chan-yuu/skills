@@ -1,0 +1,30 @@
+# 这份汇报里不许出现的内部代号（任务编号 T85 这类、提交哈希由 check_report.py 自动查）
+G0
+G1c
+G1 种子
+G1_s
+G2
+S1
+S2(b)
+S3 放置
+4005
+4019
+3024
+3010
+seed
+种子 1
+种子 2
+适配种子
+留出
+初态
+开发集
+旁路
+帧 45
+第 45 帧
+MDa
+frax
+elastiqp
+cbfpy
+vibed
+holosoma
+代理球
