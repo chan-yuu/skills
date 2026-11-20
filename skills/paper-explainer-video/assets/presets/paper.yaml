@@ -1,0 +1,8 @@
+# 论文讲解：文献基本信息（不计章号）+ 五章。主体在第 3 章“研究目标与内容”。
+chapters:
+  - {scene: Ch0Info,       module: ch0_info,       title: 文献基本信息,   numbered: false, theme: steady}
+  - {scene: Ch1Background, module: ch1_background, title: 研究背景与意义, theme: suspense}
+  - {scene: Ch2Related,    module: ch2_related,    title: 研究现状,       theme: steady}
+  - {scene: Ch3Method,     module: ch3_method,     title: 研究目标与内容, theme: focus, formula: true}
+  - {scene: Ch4Results,    module: ch4_results,    title: 研究成果与效果, theme: drive}
+  - {scene: Ch5Summary,    module: ch5_summary,    title: 总结与启发,     theme: bright, calm_sfx: true}

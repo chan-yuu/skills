@@ -1,0 +1,17 @@
+{
+ "target": "$q^{*}_{j}=q_{0,j}+\\alpha_{j}\\,a_{j}\\qquad(j=1,\\ldots,29)$",
+ "pd": "$\\tau_{j}=\\mathrm{clip}\\left(K_{p,j}\\,(q^{*}_{j}-q_{j})-K_{d,j}\\,\\dot{q}_{j},\\ \\pm\\tau_{\\max,j}\\right)$",
+ "gains": "$K_{p}=J\\,\\omega^{2},\\quad K_{d}=2\\,\\zeta\\,J\\,\\omega,\\quad \\alpha=0.25\\,\\tau_{\\max}/K_{p}$",
+ "r1": "$r_{1}=w_{1}\\,k_{\\min},\\qquad k_{\\min}=\\min\\left(k(d_{L}),\\,k(d_{R})\\right)$",
+ "r2": "$r_{2}=-w_{2}\\,s(h)\\,(1-k_{\\min}),\\qquad s(h)=\\mathrm{clip}\\left(\\frac{h-5\\,\\mathrm{mm}}{20\\,\\mathrm{mm}},\\,0,\\,1\\right)$",
+ "r3": "$r_{3}=-w_{3}\\,s(h)\\left[\\phi(d_{\\mathrm{head}})+\\phi(d_{\\mathrm{pelvis}})+\\phi(d_{\\mathrm{legs}})+\\phi(d_{\\mathrm{feet}})+(1-k_{\\min})\\,\\phi(d_{\\mathrm{torso}})\\right]$",
+ "phi": "$\\phi(d)=\\mathrm{clip}\\left(\\frac{30\\,\\mathrm{mm}-d}{30\\,\\mathrm{mm}},\\,0,\\,1\\right),\\qquad (w_{1},\\,w_{2},\\,w_{3})=(1.0,\\,1.0,\\,0.5)$",
+ "kern": "$k(d)=\\exp\\left(-\\left(d\\,/\\,5\\,\\mathrm{cm}\\right)^{2}\\right)\\quad(d>0),\\qquad k(d)=1\\quad(-2\\,\\mathrm{mm}\\leq d\\leq 0)$",
+ "kern35": "$k(3.5\\,\\mathrm{mm})=\\exp(-0.07^{2})\\approx 0.995,\\qquad k(0)=1$",
+ "qp": "$\\min_{\\tau}\\ \\Vert\\tau-\\tau_{\\mathrm{nom}}\\Vert^{2}\\quad\\mathrm{s.t.}\\ \\ \\ddot{h}_{i}+(\\alpha+\\alpha_{2})\\,\\dot{h}_{i}+\\alpha\\,\\alpha_{2}\\,h_{i}\\geq 0\\ \\ (i=1,\\ldots,24),\\quad \\tau_{\\min}\\leq\\tau\\leq\\tau_{\\max}$",
+ "hdef": "$h_{i}=d_{i}(q,\\,B)-m(t)$",
+ "onestep": "$\\hat{d}_{t+1}=d_{t}+\\dot{d}_{t}\\,\\Delta t+\\frac{1}{2}\\,\\ddot{d}_{t}\\,\\Delta t^{2},\\qquad \\Delta t=20\\,\\mathrm{ms}$",
+ "extrap": "$\\hat{p}_{t+1}=2\\,p_{t}-p_{t-1},\\qquad \\hat{R}_{t+1}=\\left(R_{t}\\,R_{t-1}^{T}\\right)R_{t}$",
+ "feasible": "$\\min_{i}\\ d_{i}(q,\\,B)\\ \\geq\\ -5\\,\\mathrm{mm}\\qquad(\\mathrm{at}\\ t=0.9\\,\\mathrm{s})$",
+ "bulge": "$r=\\mathrm{dist}(c,\\,\\partial H)+\\beta,\\qquad \\beta=32.4\\,\\mathrm{mm}$"
+}

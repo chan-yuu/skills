@@ -1,0 +1,9 @@
+# 硬核科技知识讲解（非单篇论文）：问题 → 基础 → 核心原理（主体）→ 实例与应用 → 总结。
+# 章节可按主题增删改名，scene/module 与 scenes/ 下的文件对应即可。
+chapters:
+  - {scene: Ch0Intro,      module: ch0_intro,      title: 引子,           numbered: false, theme: suspense}
+  - {scene: Ch1Problem,    module: ch1_problem,    title: 问题从哪里来,   theme: steady}
+  - {scene: Ch2Basics,     module: ch2_basics,     title: 预备知识,       theme: steady, formula: true}
+  - {scene: Ch3Core,       module: ch3_core,       title: 核心原理,       theme: focus, formula: true}
+  - {scene: Ch4Practice,   module: ch4_practice,   title: 实例与应用,     theme: drive}
+  - {scene: Ch5Summary,    module: ch5_summary,    title: 总结与延伸,     theme: bright, calm_sfx: true}

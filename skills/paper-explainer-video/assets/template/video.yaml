@@ -1,0 +1,15 @@
+# 视频工程配置（所有脚本都从这里读：章节顺序、语速、配音音色、成片变速）
+kind: __KIND__              # paper（论文讲解）| topic（科技知识讲解）
+name: __NAME__              # 成片文件名前缀：build/<name>_讲解.mp4
+title: __TITLE__
+
+# 配音语速：CosyVoice 原生变速（音高不变）。画面时长由配音决定，所以画面节奏自动跟着变。
+speed: 1.2
+# 成片整体再变速（ffmpeg，画面+声音一起）。1.0 = 不额外变速；例如 1.25 会另外导出 <name>_讲解_1.25x.mp4
+final_speed: 1.0
+
+voice:
+  ref_wav: voice/reference.wav    # 参考音色（24 kHz 单声道）；默认是本人声音。换声音用 voice/set_voice.sh
+  ref_text: voice/reference.txt   # 参考录音的逐字文本（必须逐字一致）
+
+# chapters 由 new_project.sh 按 kind 从 presets 填入

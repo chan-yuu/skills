@@ -1,0 +1,93 @@
+# 读音规范化词典（方案 §3.2）。按“最长匹配优先”替换；纯 ASCII 词条只在不与其他字母数字相连时替换。
+# 数字、百分比、单位、倍数、章节号由 make_lines.py 中的规则统一处理（在本词典之后）。
+abbr:
+  AC-MPC: A C M P C
+  AC-MLP: A C M L P
+  L1-MPC: L 一 M P C
+  L1 MPC: L 一 M P C
+  MPVE: M P V E
+  MPCC: M P C C
+  MPPI: M P P I
+  MBRL: M B R L
+  LQR: L Q R
+  iLQR: i L Q R
+  RTI: R T I
+  GAE: G A E
+  BEM: B E M
+  B E M: B E M
+  TD: T D
+  ReLU: Re L U
+  RPG: R P G
+  XY: X Y
+  SAC: S A C
+  PPO: P P O
+  DDPG: D D P G
+  MPC: M P C
+  KKT: K K T
+  MLP: M L P
+  RA-L: R A L
+  CBF-RL: C B F R L
+  CBF-QP: C B F 二次规划
+  HOCBF: 高阶 C B F
+  CBF: C B F
+  QP: Q P
+  RL: R L
+  PD: P D
+  IK: 逆运动学
+  OSC: 操作空间控制
+  CoM: 质心
+  CPU: C P U
+  GPU: G P U
+  VR: VR
+  GMR: G M R
+  JAX: Jax
+  SHIELD: Shield
+  TORO: Toro
+names:
+  表 III: 表三
+  表 II: 表二
+  表 IV: 表四
+  表 V: 表五
+  表 I: 表一
+  SplitS: Split S
+  Scaramuzza: 斯卡拉穆扎
+  Cholesky: 乔列斯基
+  sigmoid: sigmoid
+  YouTube: YouTube
+  BarrierNet: Barrier Net
+  Unitree G1: 宇树 G 一
+  宇树 G1: 宇树 G 一
+  G1: G 一
+  TWIST2: Twist 二
+  SONIC: Sonic
+  ROS2: ROS 二
+  ConstrainedMimic: Constrained Mimic
+  ElastiQP: Elastic Q P
+  cbfpy: C B F 派
+  Jetson Orin Nano: Jetson Orin Nano
+  Pavone: Pavone
+  Khatib: Khatib
+symbols:
+  λ: 拉姆达
+  γ: 伽马
+  Σ: 西格玛
+  θ: 西塔
+  ω: 欧米伽
+  τ: 套
+  ψ: 普赛
+  ε: 伊普西龙
+  α: 阿尔法
+  "=": 等于
+  ℓ1: L 一
+  "×": 倍
+  "→": 到
+  "≥": 大于等于
+  "≤": 小于等于
+  "−": 负
+  "‖": ""
+units:
+  m/s: 米每秒
+  kHz: 千赫兹
+  Hz: 赫兹
+  mm: 毫米
+  ms: 毫秒

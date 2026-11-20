@@ -13,7 +13,9 @@
 | `paper-mineru-extract-en` | `skills/paper-mineru-extract-en` | 基于 MinerU API 的学术论文精准解析与公式/图表对齐校验，提取纯净英文原文 Markdown |
 | `paper-prereading` | `skills/paper-prereading` | 学术论文（RL/ML为主）读前扫盲文档生成，讲透所有数学符号、公式含义、核心概念与图表 |
 | `paper-talk-deck` | `skills/paper-talk-deck` | 论文汇报 PPT（v3版式 .pptx）与逐页对应讲稿（.docx）自动化生成及构建工具链 |
+| `paper-explainer-video` | `skills/paper-explainer-video` | 论文与硬核科技知识讲解视频自动化制作（Manim 动画 + CosyVoice3 零样本声音克隆配音 + 字幕配乐） |
 | `experiment-report-deck` | `skills/experiment-report-deck` | 实验记录、结果与录像重组为汇报 PPT（模板版 .pptx）与逐页讲稿（.docx），支持素材剪辑与构建脚本 |
+| `research-report-deck` | `skills/research-report-deck` | 综合研究汇报 PPT 与逐页讲稿制作，统合实验阶段汇报与论文精读汇报风格，支持原图裁切与公式渲染 |
 | `progressive-dev-docs` | `skills/progressive-dev-docs` | 渐进式开发文档方法论：逐层展开设计树（系统→模块→接口→脚手架），数据流与接口契约驱动 |
 
 ---
@@ -24,9 +26,9 @@
 将需要的 Skill 目录复制或软链接至目标工程的 `.agents/skills/` 或 `skills/` 下：
 
 ```bash
-# 示例：引入 experiment-report-deck 到当前项目
+# 示例：引入 research-report-deck 到当前项目
 mkdir -p /path/to/your/project/.agents/skills
-cp -r skills/experiment-report-deck /path/to/your/project/.agents/skills/
+cp -r skills/research-report-deck /path/to/your/project/.agents/skills/
 ```
 
 ### 2. 作为全局技能使用（Antigravity）
@@ -34,8 +36,8 @@ cp -r skills/experiment-report-deck /path/to/your/project/.agents/skills/
 
 ```bash
 mkdir -p ~/.gemini/config/skills
-# 示例：全局挂载 experiment-report-deck
-ln -s "$(pwd)/skills/experiment-report-deck" ~/.gemini/config/skills/experiment-report-deck
+# 示例：全局挂载 research-report-deck
+ln -s "$(pwd)/skills/research-report-deck" ~/.gemini/config/skills/research-report-deck
 ```
 
 ---
@@ -50,10 +52,12 @@ skills/
     ├── company-tech-doc/         # 公司技术文档撰写规范与模板
     ├── experiment-report-deck/   # 实验结果汇报 PPT 与配套讲稿生成
     ├── la-resident-dialogues/    # 洛杉矶日常多轮对话生成
+    ├── paper-explainer-video/    # 论文与科技知识 Manim+克隆配音讲解视频
     ├── paper-mineru-extract-en/  # MinerU 论文全文精准提取与校验
     ├── paper-prereading/         # 论文读前符号扫盲与概念铺垫
     ├── paper-talk-deck/          # 论文组会汇报 PPT 与配套讲稿生成
-    └── progressive-dev-docs/     # 渐进式开发文档与接口脚手架方法论
+    ├── progressive-dev-docs/     # 渐进式开发文档与接口脚手架方法论
+    └── research-report-deck/     # 综合研究汇报 PPT（实验/论文精读）与讲稿
 ```
 
 ---
