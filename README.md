@@ -4,12 +4,13 @@
 
 ---
 
-## 包含的 Skill 列表（共 13 个）
+## 包含的 Skill 列表（共 14 个）
 
 | Skill 名称 | 路径 | 核心功能简介 |
 | :--- | :--- | :--- |
 | `animated-framework-diagram` | `skills/animated-framework-diagram` | 科研架构图三件套同步制作：可编辑 draw.io 图、OOXML 原生逐击动画 PPTX 及可选 Manim 中文机理动画 |
 | `company-tech-doc` | `skills/company-tech-doc` | 面向公司技术介绍的项目 README 与架构设计文档编写（先原理架构、后部署使用） |
+| `drawio` | `skills/drawio` | 生成原生可编辑 `.drawio` 图表（支持 Mermaid 自动转 draw.io 布局、直接 XML 编写及 PNG/SVG/PDF 导出） |
 | `ethics-paper-writing` | `skills/ethics-paper-writing` | 中文伦理论文与科技伦理评论写作指导：重论证结构、价值冲突与反方回应，去除 AI 腔 |
 | `experiment-report-deck` | `skills/experiment-report-deck` | 实验记录、结果与录像重组为汇报 PPT（模板版 .pptx）与逐页讲稿（.docx），支持素材剪辑与构建脚本 |
 | `Humanizer-zh` | `skills/Humanizer-zh` | 中文文本去 AI 腔与模板化表达润色，保留事实与作者原声 |
@@ -55,6 +56,7 @@ skills/
 └── skills/
     ├── animated-framework-diagram/  # 科研架构图 draw.io + 原生动画 PPTX + Manim
     ├── company-tech-doc/            # 公司技术文档撰写规范与模板
+    ├── drawio/                      # 原生可编辑 .drawio 图表生成与 Mermaid 转换
     ├── ethics-paper-writing/        # 中文伦理论文论证与去 AI 腔写作
     ├── experiment-report-deck/      # 实验结果汇报 PPT 与配套讲稿生成
     ├── Humanizer-zh/                # 中文文本去模板化与自然化润色
